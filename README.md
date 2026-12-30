@@ -4,7 +4,9 @@
 
 <h1 align="center">Anti-AI-Slop</h1>
 
-A comprehensive UI/UX design standard for AI coding agents that prevents generic, template-like interfaces and guides agents to think like a thoughtful product designer, UX designer, and frontend engineer. Instead of defaulting to repetitive card grids, decorative gradients, placeholder data, and fashionable effects, it enforces an intentional workflow—inspecting the existing project, establishing a product-specific design direction, prioritizing usability and accessibility, and verifying real interactions—so every website, dashboard, app, or component feels deliberately crafted and production-ready.
+<p align="justify">
+  A comprehensive UI/UX design standard for AI coding agents that prevents generic, template-like interfaces and guides agents to think like a thoughtful product designer, UX designer, and frontend engineer. Instead of defaulting to repetitive card grids, decorative gradients, placeholder data, and fashionable effects, it enforces an intentional workflow—inspecting the existing project, establishing a product-specific design direction, prioritizing usability and accessibility, and verifying real interactions—so every website, dashboard, app, or component feels deliberately crafted and production-ready.
+</p>
 
 ## Installation
 
