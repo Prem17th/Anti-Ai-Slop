@@ -5,7 +5,7 @@
 <h1 align="center">Anti-AI-Slop</h1>
 
 <p align="center">
-  A concise UI/UX design standard for AI coding agents. It prevents generic, template-like interfaces and guides agents to build intentional, accessible, production-ready products.
+  A UI/UX design standard for AI coding agents that prevents generic, template-like interfaces.
 </p>
 
 ## Installation
